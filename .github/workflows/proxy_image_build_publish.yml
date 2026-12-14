@@ -34,5 +34,5 @@ jobs:
           platforms: linux/amd64,linux/arm64
           no-cache: true
           push: true
-          tags: infoiplitin/bahmni-proxy:OHC-${{env.ARTIFACT_VERSION}},infoiplitin/proxy:OHC-latest
+          tags: infoiplitin/bahmni-proxy:OHC-${{env.ARTIFACT_VERSION}},infoiplitin/bahmni-proxy:OHC-latest
  
